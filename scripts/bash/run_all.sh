@@ -36,10 +36,10 @@ if [ -z "$AUTH_LOG" ]; then
 fi
 
 echo "== linux_audit =="
-./scripts/bash/linux_audit.sh --output "$OUT_DIR/linux_audit.txt"
+bash ./scripts/bash/linux_audit.sh --output "$OUT_DIR/linux_audit.txt"
 
 echo "== ssh_failed_logons ($AUTH_LOG) =="
-./scripts/bash/ssh_failed_logons.sh --log "$AUTH_LOG" --output "$OUT_DIR/ssh_failed_logons.txt"
+bash ./scripts/bash/ssh_failed_logons.sh --log "$AUTH_LOG" --output "$OUT_DIR/ssh_failed_logons.txt"
 
 if [ -x .venv/bin/python ] || command -v python3 >/dev/null 2>&1; then
   PY="${PY:-$([ -x .venv/bin/python ] && echo .venv/bin/python || echo python3)}"
