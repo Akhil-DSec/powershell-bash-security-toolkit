@@ -1,0 +1,11 @@
+# Known-bad indicators — SYNTHETIC LAB DATA ONLY.
+# These are invented indicators for testing the IOC checker. They are not
+# real threat intelligence and must never be treated as such.
+# One indicator per line; lines starting with '#' are comments.
+# Format: IPv4, domain, or SHA-256 hash.
+203.0.113.45
+198.51.100.23
+malicious.example
+evil-c2.example
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+d41d8cd98f00b204e9800998ecf8427e

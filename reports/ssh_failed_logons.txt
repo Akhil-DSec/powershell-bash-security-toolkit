@@ -1,0 +1,18 @@
+## SECTION: meta
+host=htch-runtime
+generated=2026-12-10T02:01:00Z
+log=data/sample_auth.log
+## SECTION: failed_ssh_by_ip
+203.0.113.45 9
+198.51.100.23 3
+192.0.2.77 2
+## SECTION: failed_ssh_by_user
+root 6
+test 2
+deploy 2
+admin 2
+oracle 1
+git 1
+## SECTION: summary
+total_failed=14
+unique_source_ips=3

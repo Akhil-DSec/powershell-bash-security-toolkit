@@ -1,0 +1,49 @@
+{
+  "world_writable_count": 0,
+  "suid_count": 11,
+  "listening_port_count": 0,
+  "uid0_accounts": [
+    "root"
+  ],
+  "total_accounts": 22,
+  "sysctl_pass": 4,
+  "sysctl_fail": 4,
+  "sysctl_failures": [
+    "net.ipv4.conf.all.accept_redirects",
+    "net.ipv4.conf.all.send_redirects",
+    "net.ipv4.conf.default.accept_redirects",
+    "net.ipv4.conf.all.log_martians"
+  ],
+  "ssh_total_failed": 14,
+  "ssh_unique_source_ips": 3,
+  "ssh_top_source_ip": {
+    "name": "203.0.113.45",
+    "count": 9
+  },
+  "ssh_failed_by_user": [
+    {
+      "name": "root",
+      "count": 6
+    },
+    {
+      "name": "test",
+      "count": 2
+    },
+    {
+      "name": "deploy",
+      "count": 2
+    },
+    {
+      "name": "admin",
+      "count": 2
+    },
+    {
+      "name": "oracle",
+      "count": 1
+    },
+    {
+      "name": "git",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+## SECTION: meta
+host=htch-runtime
+generated=2026-12-10T02:01:00Z
+scan_dirs=/etc /usr/bin /home /tmp
+## SECTION: world_writable_files
+count=0
+## SECTION: suid_binaries
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/gpasswd
+/usr/bin/mount
+/usr/bin/newgidmap
+/usr/bin/newgrp
+/usr/bin/newuidmap
+/usr/bin/passwd
+/usr/bin/su
+/usr/bin/sudo
+/usr/bin/umount
+count=11
+## SECTION: listening_ports
+## SECTION: user_audit
+uid0_accounts:
+  root
+login_shell_accounts:
+  root /bin/bash
+  sync /bin/sync
+sudo_group_members:
+total_accounts=22
+## SECTION: sysctl_checks
+net.ipv4.ip_forward=0 expected=0 PASS
+net.ipv4.conf.all.accept_redirects=1 expected=0 FAIL
+net.ipv4.conf.all.send_redirects=1 expected=0 FAIL
+net.ipv4.conf.default.accept_redirects=1 expected=0 FAIL
+net.ipv4.tcp_syncookies=1 expected=1 PASS
+kernel.randomize_va_space=2 expected=2 PASS
+fs.suid_dumpable=0 expected=0 PASS
+net.ipv4.conf.all.log_martians=0 expected=1 FAIL
+## SECTION: summary
+audit_complete=true
